@@ -1,0 +1,550 @@
+/* Estilos Generales */
+body {
+  background-color: #000000;
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #000000 !important;
+  border-bottom: 1px solid #333;
+}
+
+.navbar-brand {
+  color: #ffffff !important;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.nav-link {
+  color: #ffffff !important;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #1e90ff !important;
+}
+
+.nav-link.active {
+  color: #1e90ff !important;
+}
+
+.nav-link.disabled {
+  color: #666666 !important;
+}
+
+/* Navbar Fixed (para páginas internas) */
+.navbar.fixed-top {
+  background-color: #000000 !important;
+}
+
+/* Offcanvas */
+.offcanvas {
+  background-color: #1a1a1a !important;
+}
+
+.offcanvas-title {
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.btn-close-white {
+  filter: invert(1);
+}
+
+/* Carousel */
+.carousel-item img {
+  height: 500px;
+  object-fit: cover;
+  filter: brightness(0.8);
+}
+
+.carousel-indicators button {
+  background-color: #1e90ff;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: rgba(30, 144, 255, 0.5);
+  border-radius: 50%;
+  padding: 20px;
+}
+
+/* Carousel Caption */
+.fondocolor {
+  background-color: transparent;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.titulo {
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+  margin-bottom: 15px;
+}
+
+.parrafo {
+  font-size: 1.2rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+  margin-bottom: 10px;
+}
+
+/* Botones */
+.btn-primary {
+  background-color: #1e90ff;
+  border: none;
+  padding: 12px 30px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #0066cc;
+  transform: scale(1.05);
+}
+
+/* Cards (para galería de videos y parques) */
+.card {
+  background-color: #1a1a1a !important;
+  border: 2px solid #333 !important;
+  transition: all 0.3s ease;
+}
+
+/* Cards de videos con fondo negro */
+.card.bg-black {
+  background-color: #000000 !important;
+}
+
+.card.border-secondary {
+  border-color: #6c757d !important;
+}
+
+.card.border-danger {
+  border-color: #dc3545 !important;
+}
+
+.card.border-info {
+  border-color: #0dcaf0 !important;
+}
+
+.card.border-primary {
+  border-color: #0d6efd !important;
+}
+
+.card.border-warning {
+  border-color: #ffc107 !important;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(30, 144, 255, 0.5);
+}
+
+.card.bg-black:hover {
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.3);
+}
+
+/* Badges de categorías */
+.badge {
+  font-size: 1rem;
+  padding: 8px 15px;
+  letter-spacing: 1px;
+}
+
+/* Cards de Parques con bordes de colores */
+.park-card {
+  border-width: 3px !important;
+}
+
+.park-card.border-warning {
+  border-color: #ffc107 !important;
+}
+
+.park-card.border-info {
+  border-color: #0dcaf0 !important;
+}
+
+.park-card.border-danger {
+  border-color: #dc3545 !important;
+}
+
+.park-card.border-success {
+  border-color: #198754 !important;
+}
+
+.park-card.border-primary {
+  border-color: #0d6efd !important;
+}
+
+.park-card.border-secondary {
+  border-color: #6c757d !important;
+}
+
+.park-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.3);
+}
+
+.card-title {
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.card-body {
+  padding: 15px;
+}
+
+/* Títulos de Secciones */
+h2 {
+  color: #ffffff;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .carousel-item img {
+    height: 400px;
+  }
+  
+  .titulo {
+    font-size: 1.5rem;
+  }
+  
+  .parrafo {
+    font-size: 1rem;
+  }
+  
+  .btn-primary {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .carousel-item img {
+    height: 300px;
+  }
+  
+  .titulo {
+    font-size: 1.2rem;
+  }
+  
+  .parrafo {
+    font-size: 0.9rem;
+  }
+}
+
+/* Estilo para los placeholders de los inputs */
+.form-control::placeholder {
+  color: #999999 !important;
+  opacity: 1 !important;
+}
+
+.form-control::-webkit-input-placeholder {
+  color: #999999 !important;
+}
+
+.form-control::-moz-placeholder {
+  color: #999999 !important;
+}
+
+.form-control:-ms-input-placeholder {
+  color: #999999 !important;
+}
+
+/* Estilo para el select cuando no hay nada seleccionado */
+.form-select option[value=""] {
+  color: #999999 !important;
+}
+
+/* Asegurar que los inputs tengan el texto blanco cuando escribes */
+.form-control.text-white {
+  color: #ffffff !important;
+}
+
+.form-select.text-white {
+  color: #ffffff !important;
+}
+
+/* Padding para páginas con navbar fixed */
+body.page-with-fixed-nav {
+  padding-top: 70px;
+}
+
+/* Estilos para formularios */
+.form-select,
+.form-control {
+  background-color: #1a1a1a !important;
+  color: #ffffff !important;
+  border: 1px solid #333 !important;
+}
+
+.form-select:focus,
+.form-control:focus {
+  background-color: #1a1a1a !important;
+  color: #ffffff !important;
+  border-color: #1e90ff !important;
+  box-shadow: 0 0 0 0.25rem rgba(30, 144, 255, 0.25);
+}
+
+.form-label {
+  color: #ffffff;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+/* Texto pequeño visible en todo el formulario - VERSIÓN COMPLETA */
+
+/* Para ubicaciones de parques (Orlando, Florida) */
+.form-check-label small.text-muted {
+    color: #999999 !important;
+    font-size: 0.85rem;
+    display: block;
+    margin-top: 2px;
+    opacity: 1;
+}
+
+/* Para textos bajo inputs (Sujeto a disponibilidad, Máximo 10 personas) */
+.form-control + small.text-muted,
+.form-select + small.text-muted {
+    color: #999999 !important;
+    font-size: 0.85rem;
+    display: block;
+    margin-top: 4px;
+    opacity: 1;
+}
+
+/* Para descripciones en checkboxes de extras */
+.form-check-label small {
+    color: #999999 !important;
+    font-size: 0.85rem;
+    opacity: 1;
+}
+
+/* Para TODOS los elementos small con text-muted */
+small.text-muted {
+    color: #999999 !important;
+    opacity: 1;
+}
+
+/* Para párrafos pequeños con text-muted */
+p.text-muted.small {
+    color: #aaaaaa !important;
+    opacity: 1;
+}
+
+/* Para el área de métodos de pago y disclaimer final */
+.text-center p.text-muted,
+.text-center .text-muted {
+    color: #b0b0b0 !important;
+    opacity: 1;
+}
+
+/* Para textos dentro de cards (resumen de compra) */
+.card-body .text-muted,
+.card-body small {
+    color: #aaaaaa !important;
+    opacity: 1;
+}
+
+/* Lista sin estilo en cards */
+.list-unstyled li {
+  padding: 5px 0;
+  color: #cccccc;
+}
+
+/* Scroll suave para anclas */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+/* Estilos para el formulario de entradas */
+.ticket-option {
+  padding: 15px;
+  border: 2px solid #333;
+  border-radius: 8px;
+  background-color: #1a1a1a;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.ticket-option:hover {
+  border-color: #1e90ff;
+  background-color: #222;
+  transform: scale(1.02);
+}
+
+.ticket-option.selected {
+  border-color: #1e90ff;
+  background-color: #0d6efd15;
+  box-shadow: 0 0 15px rgba(30, 144, 255, 0.3);
+}
+
+.form-check-input {
+  cursor: pointer;
+}
+
+.form-check-input:checked {
+  background-color: #1e90ff;
+  border-color: #1e90ff;
+}
+
+/* Personalización de inputs */
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+  cursor: pointer;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  opacity: 1;
+}
+
+/* Card header personalizado */
+.card-header {
+  border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Estilos personalizados para los modales */
+.modal-content {
+  border: 1px solid rgba(79, 195, 247, 0.3);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+.modal-header {
+  background: rgba(15, 52, 96, 0.5);
+}
+
+.modal-body {
+  font-size: 0.9rem;
+}
+
+.modal-body h6 {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.modal-body .small {
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.modal-body ul {
+  padding-left: 1.5rem;
+}
+
+.modal-body li {
+  margin-bottom: 0.3rem;
+}
+
+.modal-footer {
+  background: rgba(15, 52, 96, 0.3);
+}
+
+/* FOOTER STYLES */
+footer {
+  background-color: #0a0a0a;
+  color: #cccccc;
+  padding: 40px 0 20px 0;
+  margin-top: 50px;
+  border-top: 1px solid #333;
+}
+
+footer h5 {
+  color: #ffffff;
+  font-weight: bold;
+  margin-bottom: 20px;
+  font-size: 1.2rem;
+}
+
+footer p {
+  color: #cccccc;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+footer a {
+  color: #1e90ff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #0066cc;
+  text-decoration: underline;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  font-size: 1.5rem;
+}
+
+.social-icons a {
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.social-icons a:hover {
+  transform: scale(1.2);
+}
+
+.footer-bottom {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #333;
+  text-align: center;
+}
+
+.footer-bottom p {
+  margin: 5px 0;
+  font-size: 0.9rem;
+  color: #999999;
+}
+
+.heart {
+  color: #ff0000;
+  animation: heartbeat 1.5s ease-in-out infinite;
+}
+
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+}
+
+/* Responsive para móviles */
+@media (max-width: 768px) {
+  .modal-dialog {
+    margin: 0.5rem;
+  }
+  
+  .modal-body {
+    font-size: 0.85rem;
+  }
+  
+  footer {
+    padding: 30px 0 15px 0;
+  }
+  
+  footer h5 {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+  }
+  
+  .social-icons {
+    justify-content: center;
+    margin-top: 15px;
+  }
+}

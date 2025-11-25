@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <title>Comprar Entradas - Mundo Disney</title>
+</head>
+<body class="page-with-fixed-nav">
+  <!-- Navbar -->
+  <nav class="navbar navbar-dark fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="../index.html">Mundo Disney</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasDarkNavbar" aria-labelledby="offcanvasDarkNavbarLabel">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel">Menú</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+          <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html#peliculas">Películas y Series</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html#parques">Parques de Atracciones</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="entradas.html">Compra de entradas</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html#preguntas">Preguntas Frecuentes</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Banner de Entradas -->
+  <section class="container-fluid p-0">
+    <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 80px 20px; text-align: center;">
+      <h1 class="text-white display-4 fw-bold mb-3">🎫 Compra tus Entradas</h1>
+      <p class="text-white lead">Vive la magia de Disney en cualquiera de nuestros parques temáticos</p>
+    </div>
+  </section>
+
+  <!-- Formulario de Compra -->
+  <section class="container mt-5 mb-5">
+    <div class="row justify-content-center">
+      <div class="col-12 col-lg-8">
+        <div class="card bg-dark text-white border-primary">
+          <div class="card-header bg-primary text-white">
+            <h3 class="mb-0">📝 Datos de tu Reserva</h3>
+          </div>
+          <div class="card-body p-4">
+            <form id="formEntradas">
+              
+              <!-- Sección 1: Selección de Parque -->
+              <div class="mb-4">
+                <h5 class="text-primary mb-3">🏰 Selecciona tu Parque</h5>
+                <div class="row g-3">
+                  <div class="col-12 col-md-6">
+                    <div class="form-check ticket-option">
+                      <input class="form-check-input" type="radio" name="parque" id="magicKingdom" value="Magic Kingdom" required>
+                      <label class="form-check-label w-100" for="magicKingdom">
+                        <strong>⭐ Magic Kingdom</strong><br>
+                        <small class="text-muted">Orlando, Florida</small>
+                      </label>
+                    </div>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <div class="form-check ticket-option">
+                      <input class="form-check-input" type="radio" name="parque" id="epcot" value="EPCOT">
+                      <label class="form-check-label w-100" for="epcot">
+                        <strong>🌍 EPCOT</strong><br>
+                        <small class="text-muted">Orlando, Florida</small>
+                      </label>
+                    </div>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <div class="form-check ticket-option">
+                      <input class="form-check-input" type="radio" name="parque" id="hollywood" value="Hollywood Studios">
+                      <label class="form-check-label w-100" for="hollywood">
+                        <strong>🎬 Hollywood Studios</strong><br>
+                        <small class="text-muted">Orlando, Florida</small>
+                      </label>
+                    </div>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <div class="form-check ticket-option">
+                      <input class="form-check-input" type="radio" name="parque" id="animalKingdom" value="Animal Kingdom">
+                      <label class="form-check-label w-100" for="animalKingdom">
+                        <strong>🦁 Animal Kingdom</strong><br>
+                        <small class="text-muted">Orlando, Florida</small>
+                      </label>
+                    </div>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <div class="form-check ticket-option">
+                      <input class="form-check-input" type="radio" name="parque" id="disneyland" value="Disneyland">
+                      <label class="form-check-label w-100" for="disneyland">
+                        <strong>✨ Disneyland</strong><br>
+                        <small class="text-muted">Anaheim, California</small>
+                      </label>
+                    </div>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <div class="form-check ticket-option">
+                      <input class="form-check-input" type="radio" name="parque" id="california" value="California Adventure">
+                      <label class="form-check-label w-100" for="california">
+                        <strong>🎡 California Adventure</strong><br>
+                        <small class="text-muted">Anaheim, California</small>
+                      </label>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <hr class="my-4 border-secondary">
+
+              <!-- Sección 2: Tipo de Entrada -->
+              <div class="mb-4">
+                <h5 class="text-primary mb-3">🎟️ Tipo de Entrada</h5>
+                <select class="form-select form-select-lg bg-dark text-white border-secondary" id="tipoEntrada" required>
+                  <option value="" selected>Selecciona el tipo de entrada</option>
+                  <option value="1dia-109">1 Día - $109 USD por persona</option>
+                  <option value="2dias-199">2 Días - $199 USD por persona (Ahorra $19)</option>
+                  <option value="3dias-279">3 Días - $279 USD por persona (Ahorra $48)</option>
+                  <option value="4dias-349">4 Días - $349 USD por persona (Ahorra $87)</option>
+                  <option value="5dias-399">5 Días - $399 USD por persona (Ahorra $146)</option>
+                  <option value="anual-1299">Pase Anual - $1,299 USD</option>
+                </select>
+              </div>
+
+              <hr class="my-4 border-secondary">
+
+              <!-- Sección 3: Fecha y Personas -->
+              <div class="mb-4">
+                <h5 class="text-primary mb-3">📅 Fecha y Visitantes</h5>
+                <div class="row g-3">
+                  <div class="col-12 col-md-6">
+                    <label for="fechaVisita" class="form-label">Fecha de Visita *</label>
+                    <input type="date" class="form-control form-control-lg bg-dark text-white border-secondary" id="fechaVisita" required>
+                    <small class="text-muted">Sujeto a disponibilidad</small>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <label for="numPersonas" class="form-label">Número de Personas *</label>
+                    <input type="number" class="form-control form-control-lg bg-dark text-white border-secondary" id="numPersonas" min="1" max="10" value="1" required>
+                    <small class="text-muted">Máximo 10 personas</small>
+                  </div>
+                </div>
+              </div>
+
+              <hr class="my-4 border-secondary">
+
+              <!-- Sección 4: Datos Personales -->
+              <div class="mb-4">
+                <h5 class="text-primary mb-3">👤 Datos Personales</h5>
+                <div class="row g-3">
+                  <div class="col-12 col-md-6">
+                    <label for="nombre" class="form-label">Nombre Completo *</label>
+                    <input type="text" class="form-control bg-dark text-white border-secondary" id="nombre" placeholder="Juan Pérez"required>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <label for="email" class="form-label">Email *</label>
+                    <input type="email" class="form-control bg-dark text-white border-secondary" id="email" placeholder="ejemplo@correo.com" required>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <label for="telefono" class="form-label">Teléfono *</label>
+                    <input type="tel" class="form-control bg-dark text-white border-secondary" id="telefono" placeholder="+54 11 1234-5678" required>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <label for="pais" class="form-label">País *</label>
+                    <select class="form-select bg-dark text-white border-secondary" id="pais" required>
+                      <option value="" selected>Selecciona tu país</option>
+                      <option value="AR">Argentina</option>
+                      <option value="BR">Brasil</option>
+                      <option value="CL">Chile</option>
+                      <option value="CO">Colombia</option>
+                      <option value="MX">México</option>
+                      <option value="US">Estados Unidos</option>
+                      <option value="ES">España</option>
+                      <option value="OTHER">Otro</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <hr class="my-4 border-secondary">
+
+              <!-- Sección 5: Extras Opcionales -->
+              <div class="mb-4">
+                <h5 class="text-primary mb-3">✨ Extras Opcionales</h5>
+                <div class="form-check mb-2">
+                  <input class="form-check-input" type="checkbox" id="fastPass" value="fastpass">
+                  <label class="form-check-label" for="fastPass">
+                    <strong>Lightning Lane (Fast Pass)</strong> - $15 USD/persona
+                    <br><small class="text-muted">Evita las filas en las atracciones principales</small>
+                  </label>
+                </div>
+                <div class="form-check mb-2">
+                  <input class="form-check-input" type="checkbox" id="photoPass" value="photopass">
+                  <label class="form-check-label" for="photoPass">
+                    <strong>Memory Maker (PhotoPass)</strong> - $169 USD
+                    <br><small class="text-muted">Descarga ilimitada de todas tus fotos</small>
+                  </label>
+                </div>
+                <div class="form-check mb-2">
+                  <input class="form-check-input" type="checkbox" id="seguro" value="seguro">
+                  <label class="form-check-label" for="seguro">
+                    <strong>Seguro de Viaje</strong> - $25 USD/persona
+                    <br><small class="text-muted">Protección completa para tu visita</small>
+                  </label>
+                </div>
+              </div>
+
+              <hr class="my-4 border-secondary">
+
+              <!-- Resumen de Precio -->
+              <div class="mb-4">
+                <div class="card bg-secondary bg-opacity-25 border-primary">
+                  <div class="card-body">
+                    <h5 class="text-primary mb-3">💰 Resumen de tu Compra</h5>
+                    <div class="d-flex justify-content-between mb-2">
+                      <span class="text-white">Entradas:</span>
+                      <span id="precioEntradas">$0 USD</span>
+                    </div>
+                    <div class="d-flex justify-content-between mb-2">
+                      <span class="text-white">Extras:</span>
+                      <span id="precioExtras">$0 USD</span>
+                    </div>
+                    <hr class="border-secondary">
+                    <div class="d-flex justify-content-between">
+                      <strong class="fs-5" style="color: #ffffff;">Total:</strong>
+                      <strong class="fs-5 text-success" id="precioTotal">$0 USD</strong>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Términos y Condiciones -->
+              <div class="form-check mb-4">
+                <input class="form-check-input" type="checkbox" id="terminos" required>
+                <label class="form-check-label" for="terminos">
+                  Acepto los <a href="#" class="text-primary">términos y condiciones</a> y la <a href="#" class="text-primary">política de privacidad</a> *
+                </label>
+              </div>
+
+              <!-- Botones -->
+              <div class="d-grid gap-2">
+                <button type="submit" class="btn btn-primary btn-lg">
+                  🎟️ Proceder al Pago
+                </button>
+                <a href="../index.html#parques" class="btn btn-outline-secondary">
+                  Volver a Parques
+                </a>
+              </div>
+
+              <div class="mt-4 text-center">
+                <p class="text-muted small mb-2">
+                  <strong>Métodos de Pago Aceptados:</strong>
+                </p>
+                <p class="text-muted small">
+                  💳 Visa | Mastercard | American Express | PayPal | Mercado Pago
+                </p>
+                <p class="text-muted small mt-3">
+                  * Los precios están sujetos a cambios según la temporada y disponibilidad
+                </p>
+              </div>
+
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección de Información Adicional -->
+  <section class="container mb-5">
+    <div class="row g-4">
+      <div class="col-12 col-md-4">
+        <div class="card bg-dark text-white h-100 border-info">
+          <div class="card-body text-center">
+            <h3 class="text-info">📱</h3>
+            <h5 class="card-title">Ticket Digital</h5>
+            <p class="card-text">Recibe tus entradas por email al instante. No necesitas imprimir nada.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-4">
+        <div class="card bg-dark text-white h-100 border-success">
+          <div class="card-body text-center">
+            <h3 class="text-success">🔄</h3>
+            <h5 class="card-title">Cancelación Flexible</h5>
+            <p class="card-text">Cancela hasta 48 horas antes y recibe reembolso completo.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-4">
+        <div class="card bg-dark text-white h-100 border-warning">
+          <div class="card-body text-center">
+            <h3 class="text-warning">🎁</h3>
+            <h5 class="card-title">Beneficios Extras</h5>
+            <p class="card-text">Accede a descuentos en tiendas y restaurantes dentro del parque.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal Términos y Condiciones -->
+  <div class="modal fade" id="modalTerminos" tabindex="-1" aria-labelledby="modalTerminosLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-scrollable modal-lg">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header border-primary">
+          <h5 class="modal-title text-primary" id="modalTerminosLabel">📜 Términos y Condiciones</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body" style="max-height: 70vh;">
+          
+          <h6 class="text-primary mt-3">1. Aceptación de los Términos</h6>
+          <p class="small">Al acceder y utilizar el sitio web de Mundo Disney, usted acepta estar sujeto a estos términos y condiciones de uso.</p>
+          
+          <h6 class="text-primary mt-3">2. Compra de Entradas</h6>
+          <p class="small">Las entradas adquiridas son válidas únicamente para la fecha y horario seleccionados. No se permiten cambios ni devoluciones una vez confirmada la compra.</p>
+          
+          <h6 class="text-primary mt-3">3. Uso del Parque</h6>
+          <ul class="small">
+            <li>Todas las personas deben presentar su entrada válida para ingresar al parque.</li>
+            <li>Los menores de edad deben estar acompañados por un adulto responsable.</li>
+            <li>Mundo Disney se reserva el derecho de admisión.</li>
+            <li>Está prohibido ingresar con alimentos, bebidas o elementos peligrosos.</li>
+          </ul>
+          
+          <h6 class="text-primary mt-3">4. Política de Cancelación</h6>
+          <p class="small">Las cancelaciones deben realizarse con al menos 48 horas de anticipación para obtener un reembolso del 80%. No se realizan reembolsos para cancelaciones con menos de 48 horas de anticipación.</p>
+          
+          <h6 class="text-primary mt-3">5. Responsabilidad</h6>
+          <p class="small">Mundo Disney no se hace responsable por pérdidas, robos o daños a objetos personales dentro de las instalaciones del parque.</p>
+          
+          <h6 class="text-primary mt-3">6. Contacto</h6>
+          <p class="small">Para cualquier consulta sobre estos términos, puede contactarnos en: <strong class="text-primary">info@mundodisney.com</strong></p>
+          
+          <p class="text-muted mt-4"><small>Última actualización: Noviembre 2025</small></p>
+        </div>
+        <div class="modal-footer border-primary">
+          <button type="button" class="btn btn-primary btn-sm" data-bs-dismiss="modal">Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Política de Privacidad -->
+  <div class="modal fade" id="modalPrivacidad" tabindex="-1" aria-labelledby="modalPrivacidadLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-scrollable modal-lg">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header border-primary">
+          <h5 class="modal-title text-primary" id="modalPrivacidadLabel">🔒 Política de Privacidad</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body" style="max-height: 70vh;">
+          
+          <h6 class="text-primary mt-3">1. Información que Recopilamos</h6>
+          <p class="small">En Mundo Disney recopilamos la siguiente información personal:</p>
+          <ul class="small">
+            <li>Nombre completo</li>
+            <li>Correo electrónico</li>
+            <li>Número de teléfono</li>
+            <li>País de residencia</li>
+          </ul>
+          
+          <h6 class="text-primary mt-3">2. Uso de la Información</h6>
+          <p class="small">Utilizamos su información personal para:</p>
+          <ul class="small">
+            <li>Procesar su compra de entradas</li>
+            <li>Enviar confirmaciones y notificaciones</li>
+            <li>Mejorar nuestros servicios</li>
+            <li>Comunicar ofertas especiales (solo si usted lo autoriza)</li>
+          </ul>
+          
+          <h6 class="text-primary mt-3">3. Protección de Datos</h6>
+          <p class="small">Implementamos medidas de seguridad para proteger su información personal contra acceso no autorizado. Toda la información se almacena en servidores seguros con encriptación SSL.</p>
+          
+          <h6 class="text-primary mt-3">4. Compartir Información</h6>
+          <p class="small">No vendemos, alquilamos ni compartimos su información personal con terceros, excepto cuando sea necesario para procesar su compra o cuando la ley lo requiera.</p>
+          
+          <h6 class="text-primary mt-3">5. Sus Derechos</h6>
+          <p class="small">Usted tiene derecho a acceder, corregir o solicitar la eliminación de su información personal en cualquier momento.</p>
+          
+          <h6 class="text-primary mt-3">6. Contacto</h6>
+          <p class="small">Para cualquier pregunta sobre esta política, contáctenos en: <strong class="text-primary">info@mundodisney.com</strong></p>
+          
+          <p class="text-muted mt-4"><small>Última actualización: Noviembre 2025</small></p>
+        </div>
+        <div class="modal-footer border-primary">
+          <button type="button" class="btn btn-primary btn-sm" data-bs-dismiss="modal">Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <!-- Columna 1: Información -->
+        <div class="col-12 col-md-4">
+          <h5>🏰 Mundo Disney</h5>
+          <p>Tu portal mágico para vivir experiencias inolvidables en los parques temáticos más famosos del mundo.</p>
+          <p class="mb-1"><strong>📧 Email:</strong> info@mundodisney.com</p>
+          <p class="mb-1"><strong>📞 Teléfono:</strong> +1 (800) DISNEY-00</p>
+          <p><strong>📍 Ubicación:</strong> Orlando, Florida</p>
+        </div>
+
+        <!-- Columna 2: Enlaces Rápidos -->
+        <div class="col-12 col-md-4">
+          <h5>🔗 Enlaces Rápidos</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="../index.html#peliculas">Películas</a></li>
+            <li class="mb-2"><a href="../index.html#parques">Parques de Atracciones</a></li>
+            <li class="mb-2"><a href="entradas.html">Compra de Entradas</a></li>
+            <li class="mb-2"><a href="../index.html#preguntas">Preguntas Frecuentes</a></li>
+            <li class="mb-2">
+              <a href="#" data-bs-toggle="modal" data-bs-target="#modalTerminos">Términos y Condiciones</a>
+            </li>
+            <li class="mb-2">
+              <a href="#" data-bs-toggle="modal" data-bs-target="#modalPrivacidad">Política de Privacidad</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Columna 3: Redes Sociales -->
+        <div class="col-12 col-md-4">
+          <h5>🌐 Síguenos</h5>
+          <p>Mantente al día con nuestras últimas noticias y ofertas especiales.</p>
+          <div class="social-icons mt-3">
+            <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" title="Twitter"><i class="fab fa-x-twitter"></i></a>
+            <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p class="mb-2">
+          © 2025 Mundo Disney. Todos los derechos reservados.
+        </p>
+        <p class="mb-0">
+          Desarrollado con <span class="heart">❤️</span> por <strong>Laura Britos</strong>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/script.js"></script>
+  <script src="../js/entradas.js"></script>
+</body>
+</html>
